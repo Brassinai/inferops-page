@@ -11,6 +11,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      imagesrcset="assets/homelab-cluster-800.webp 800w, assets/homelab-cluster-1600.webp 1600w"
+      imagesizes="(max-width: 1120px) 100vw, (max-width: 1380px) 54vw, 740px"
+      fetchpriority="high"
+    />
+    <link
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
@@ -71,7 +79,13 @@
           </div>
           <div class="hero-visual" aria-label="Homelab cluster rendering">
             <img
-              src="assets/homelab-cluster.png"
+              src="assets/homelab-cluster-800.webp"
+              srcset="assets/homelab-cluster-800.webp 800w, assets/homelab-cluster-1600.webp 1600w"
+              sizes="(max-width: 1120px) 100vw, (max-width: 1380px) 54vw, 740px"
+              width="1717"
+              height="916"
+              fetchpriority="high"
+              decoding="async"
               alt="A GPU workstation rack for a homelab inference cluster"
             />
           </div>
