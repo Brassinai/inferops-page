@@ -6,6 +6,10 @@ order: 20
 
 # Deploy your first model
 
+To have an agent set up InferOps and deploy a suitable first model, start with
+[agent skills](/docs/getting-started/agent-skills/). The examples below assume
+InferOps is already installed and show how to declare a model yourself.
+
 A `ModelDeployment` captures the model source, runtime, resources, cache, activation policy, and routing shape in one object. You can create it from Python, raw YAML, or the CLI.
 
 ## Option A: Python SDK

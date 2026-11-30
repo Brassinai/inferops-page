@@ -29,6 +29,21 @@ InferOps handles that operational layer for you. You describe what you want — 
 - **Expose a stable OpenAI-compatible route.** The gateway keeps `/models/<name>/v1/...` working across pod restarts.
 - **Connect to InferCloud later.** Start private, then optionally share approved capacity through a managed federation layer.
 
+## Get started with agent skills
+
+InferOps skills give a coding agent instructions and tools for setup, model
+deployment, and operations. The `inferops-setup` skill can inspect your system,
+install missing supported prerequisites and InferOps, then deploy and verify a
+model. You do not need to work through the manual cluster setup first.
+
+For example, after installing the skill, ask your agent:
+
+> Use $inferops-setup to install InferOps, deploy a suitable chat model, and show me how to call it locally.
+
+[Get started with agent skills](/docs/getting-started/agent-skills/) for the
+installation command, more examples, and what to expect. Manual installation
+is also available.
+
 ## Architecture at a glance
 
 ```txt
@@ -81,6 +96,7 @@ for GPU time when idle.
 
 ## Next steps
 
+- [Get started with agent skills](/docs/getting-started/agent-skills/)
 - [Prepare your cluster](/docs/install/prerequisites/)
 - [Install InferOps](/docs/install/install-inferops/)
 - [Deploy your first model](/docs/getting-started/first-model/)

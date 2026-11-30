@@ -6,6 +6,10 @@ order: 10
 
 # Prerequisites
 
+For an agent-assisted setup that can install missing supported prerequisites,
+start with [InferOps agent skills](/docs/getting-started/agent-skills/). The
+instructions below are for setting up the prerequisites yourself.
+
 InferOps runs inside a Kubernetes cluster. Before you install it, you need a working cluster with `kubectl` and `helm`, a container runtime that can run your chosen inference engines, and a node-local path where model caches can be stored.
 
 ## Quick checklist

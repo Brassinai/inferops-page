@@ -134,7 +134,7 @@ function layout({ title, description, contentHtml, sidebarHtml, prevHtml, nextHt
           <a href="/#entrypoints">Entrypoints</a>
           <a href="/#provisioning">Provisioning</a>
           <a href="/#network">Network</a>
-          <a href="/#articles">Articles</a>
+          <!-- <a href="/#articles">Articles</a> -->
           <a class="active" href="/docs/" aria-current="page">Docs</a>
         </nav>
         <a class="nav-cta" href="/#entrypoints">Get started</a>
@@ -169,7 +169,33 @@ function layout({ title, description, contentHtml, sidebarHtml, prevHtml, nextHt
       </main>
 
       <footer class="footer">
-        <span>created by BrassinAi</span>
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="/" aria-label="InferOps home"><span class="brand-mark"></span>inferops</a>
+            <p>Run and manage inference on your own infrastructure.</p>
+          </div>
+          <nav class="footer-links" aria-label="Explore InferOps">
+            <h2>Explore</h2>
+            <a href="/#entrypoints">Entrypoints</a>
+            <a href="/#provisioning">Provisioning</a>
+            <a href="/#network">Network</a>
+            <!-- <a href="/#articles">Articles</a> -->
+          </nav>
+          <nav class="footer-links" aria-label="InferOps resources">
+            <h2>Resources</h2>
+            <a href="/docs/">Documentation</a>
+            <a href="/docs/getting-started/agent-skills/">Agent skills</a>
+            <a href="https://github.com/Brassinai/inferops">GitHub</a>
+          </nav>
+          <nav class="footer-links" aria-label="BrassinAI">
+            <h2>BrassinAI</h2>
+            <a href="https://brassinai.com/">About BrassinAI</a>
+            <a href="https://brassinai.com/pages/products/">Products</a>
+            <a href="https://brassinai.com/pages/blog/">Blog</a>
+            <a href="mailto:hello@brassinai.com">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">Built by <a href="https://brassinai.com/">BrassinAI</a></div>
       </footer>
     </div>
 

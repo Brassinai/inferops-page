@@ -65,6 +65,19 @@ curl http://gateway/models/gpu-vllm-qwen/v1/chat/completions \\
 inferops deactivate gpu-vllm-qwen
 inferops cache list`,
   },
+  skills: {
+    title: "Install skills and ask your agent",
+    code: `# Install the InferOps skills for Codex and Claude Code
+npx skills add https://github.com/Brassinai/inferops/tree/cloud \\
+  --skill '*' -g -a claude-code codex
+
+# Example prompts for your agent
+"Use $inferops-status to check my cluster and model health."
+
+"Use $inferops-deploy to find and deploy a suitable chat model."
+
+"Use $inferops-gateway to show me how to call my model."`,
+  },
 };
 
 const codeElement = document.querySelector("#snippet-code");

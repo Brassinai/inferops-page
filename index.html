@@ -45,10 +45,12 @@
           <a href="#entrypoints">Entrypoints</a>
           <a href="#provisioning">Provisioning</a>
           <a href="#network">Network</a>
-          <a href="#articles">Articles</a>
+          <!-- <a href="#articles">Articles</a> -->
           <a href="docs/">Docs</a>
         </nav>
-        <a class="nav-cta" href="#entrypoints">Get started</a>
+        <a class="nav-github" href="https://github.com/brassinai/inferops" aria-label="InferOps on GitHub">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.82 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.38.81 1.11.81 2.24v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+        </a>
       </header>
 
       <main>
@@ -81,7 +83,8 @@
             <p class="section-description">
               Start from the interface that fits your team: bootstrap a homelab,
               describe a model in Python, apply a Kubernetes manifest, or operate
-              active endpoints and cached model state from the CLI.
+              active endpoints and cached model state from the CLI, or work with
+              an AI agent using <a href="https://github.com/Brassinai/inferops/tree/cloud/skills">InferOps skills</a>.
             </p>
           </div>
           <div class="entry-grid">
@@ -101,6 +104,10 @@
               <button class="entry-tab" type="button" role="tab" aria-selected="false" data-tab="operate">
                 <span>04</span>
                 Operate active and cached models
+              </button>
+              <button class="entry-tab" type="button" role="tab" aria-selected="false" data-tab="skills">
+                <span>05</span>
+                Work with agent skills
               </button>
             </div>
 
@@ -231,11 +238,11 @@
               a path toward sharing approved capacity across regions, teams, or
               future external workloads.
             </p>
-            <a class="primary-button" href="#entrypoints">Get started</a>
+            <a class="primary-button" href="https://infercloud.brassinai.com" target="_blank" rel="noopener noreferrer">Get started</a>
           </div>
         </section>
 
-        <section class="articles" id="articles">
+        <!-- <section class="articles" id="articles">
           <div class="section-heading quiet">
             <h2>Articles</h2>
             <p class="section-description">Build notes for operators and model platform teams.</p>
@@ -269,11 +276,37 @@
               </div>
             </article>
           </div>
-        </section>
+        </section> -->
       </main>
 
       <footer class="footer">
-        <span>created by BrassinAi</span>
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="#" aria-label="InferOps home"><span class="brand-mark"></span>inferops</a>
+            <p>Run and manage inference on your own infrastructure.</p>
+          </div>
+          <nav class="footer-links" aria-label="Explore InferOps">
+            <h2>Explore</h2>
+            <a href="#entrypoints">Entrypoints</a>
+            <a href="#provisioning">Provisioning</a>
+            <a href="#network">Network</a>
+            <!-- <a href="#articles">Articles</a> -->
+          </nav>
+          <nav class="footer-links" aria-label="InferOps resources">
+            <h2>Resources</h2>
+            <a href="docs/">Documentation</a>
+            <a href="docs/getting-started/agent-skills/">Agent skills</a>
+            <a href="https://github.com/Brassinai/inferops">GitHub</a>
+          </nav>
+          <nav class="footer-links" aria-label="BrassinAI">
+            <h2>BrassinAI</h2>
+            <a href="https://brassinai.com/">About BrassinAI</a>
+            <a href="https://brassinai.com/pages/products/">Products</a>
+            <a href="https://brassinai.com/pages/blog/">Blog</a>
+            <a href="mailto:hello@brassinai.com">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">Built by <a href="https://brassinai.com/">BrassinAI</a></div>
       </footer>
     </div>
 
